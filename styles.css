@@ -1,0 +1,20 @@
+p {
+   front-family:verdana;
+   color:darkgoldenrod;
+   front-size:50px;
+}
+
+.paragrafo-final {
+    color:chocolate;
+}
+
+#autor {
+    front-style:italic;
+    front-size:20px;
+}
+
+li{
+    front-family:arial;
+    color:blue;
+    font-size:20px;
+}
